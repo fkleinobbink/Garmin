@@ -1,5 +1,5 @@
 {
- "synced_utc": "2026-11-28T14:08:25",
+ "synced_utc": "2026-11-28T22:45:23",
  "range": [
   "2026-11-15",
   "2026-11-28"
@@ -211,12 +211,12 @@
    {
     "calendarDate": "2026-11-28",
     "weeklyAvg": null,
-    "lastNightAvg": 55,
-    "lastNight5MinHigh": 52,
+    "lastNightAvg": 60,
+    "lastNight5MinHigh": 88,
     "baseline": null,
     "status": "NONE",
     "feedbackPhrase": "ONBOARDING_1",
-    "createTimeStamp": "2026-11-28T09:32:14.138"
+    "createTimeStamp": "2026-11-28T19:06:39.685"
    }
   ],
   "userProfilePk": 132104720

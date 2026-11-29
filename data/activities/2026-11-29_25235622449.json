@@ -175,13 +175,13 @@
   "endTimeGMT": "2026-11-29 13:02:10",
   "qualifyingDive": false,
   "activityUUID": "64315be8-30dd-4f7e-9ae3-b6e9ec019118",
-  "decoDive": false,
-  "elevationCorrected": false,
   "pr": false,
-  "manualActivity": false,
   "autoCalcCalories": false,
+  "elevationCorrected": false,
   "favorite": false,
-  "parent": false
+  "parent": false,
+  "decoDive": false,
+  "manualActivity": false
  },
  "detail": {
   "activityId": 25235622449,
@@ -237,12 +237,12 @@
     "FBT_ADAPTIVE"
    ],
    "hasMultiDayActivities": false,
-   "elevationCorrected": false,
-   "trimmed": false,
-   "manualActivity": false,
    "autoCalcCalories": false,
    "favorite": false,
+   "trimmed": false,
+   "elevationCorrected": false,
    "runPowerWindDataEnabled": true,
+   "manualActivity": false,
    "personalRecord": false,
    "gcj02": false
   },

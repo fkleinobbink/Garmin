@@ -1,10 +1,30 @@
 {
- "synced_utc": "2026-11-28T22:45:23",
+ "synced_utc": "2026-11-29T13:31:42",
  "range": [
-  "2026-11-15",
-  "2026-11-28"
+  "2026-11-16",
+  "2026-11-29"
  ],
  "activities": [
+  {
+   "activityId": 25235622449,
+   "activityName": "Den Haag Hardlopen",
+   "startTimeLocal": "2026-11-29 11:18:13",
+   "distance": 26913.5,
+   "duration": 8628.9658203125,
+   "averageHR": 145.0,
+   "maxHR": 169.0,
+   "averageSpeed": 3.11899995803833,
+   "elevationGain": 82.0,
+   "calories": 2109.0,
+   "aerobicTrainingEffect": 4.199999809265137,
+   "anaerobicTrainingEffect": 0.0,
+   "trainingEffectLabel": "AEROBIC_BASE",
+   "activityType": {
+    "typeId": 1,
+    "typeKey": "running",
+    "parentTypeId": 17
+   }
+  },
   {
    "activityId": 25208635934,
    "activityName": "Den Haag Hardlopen",
@@ -179,26 +199,6 @@
    "aerobicTrainingEffect": 3.799999952316284,
    "anaerobicTrainingEffect": 3.5,
    "trainingEffectLabel": "ANAEROBIC_CAPACITY",
-   "activityType": {
-    "typeId": 1,
-    "typeKey": "running",
-    "parentTypeId": 17
-   }
-  },
-  {
-   "activityId": 25088269785,
-   "activityName": "Den Haag Hardlopen",
-   "startTimeLocal": "2026-11-15 15:31:30",
-   "distance": 5668.56005859375,
-   "duration": 1586.1639404296875,
-   "averageHR": 164.0,
-   "maxHR": 185.0,
-   "averageSpeed": 3.573999881744385,
-   "elevationGain": 14.0,
-   "calories": 456.0,
-   "aerobicTrainingEffect": 3.5,
-   "anaerobicTrainingEffect": 1.899999976158142,
-   "trainingEffectLabel": "TEMPO",
    "activityType": {
     "typeId": 1,
     "typeKey": "running",

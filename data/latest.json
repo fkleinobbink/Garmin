@@ -1,8 +1,8 @@
 {
- "synced_utc": "2026-11-30T20:14:18",
+ "synced_utc": "2026-12-01T07:43:07",
  "range": [
-  "2026-11-17",
-  "2026-11-30"
+  "2026-11-18",
+  "2026-12-01"
  ],
  "activities": [
   {
@@ -199,26 +199,6 @@
    "aerobicTrainingEffect": 2.700000047683716,
    "anaerobicTrainingEffect": 0.0,
    "trainingEffectLabel": "AEROBIC_BASE",
-   "activityType": {
-    "typeId": 1,
-    "typeKey": "running",
-    "parentTypeId": 17
-   }
-  },
-  {
-   "activityId": 25111390411,
-   "activityName": "Den Haag - 3x1k 3:35+5x300m",
-   "startTimeLocal": "2026-11-17 18:20:46",
-   "distance": 9506.3896484375,
-   "duration": 3178.31201171875,
-   "averageHR": 155.0,
-   "maxHR": 192.0,
-   "averageSpeed": 2.990999937057495,
-   "elevationGain": 57.0,
-   "calories": 808.0,
-   "aerobicTrainingEffect": 3.799999952316284,
-   "anaerobicTrainingEffect": 3.5,
-   "trainingEffectLabel": "ANAEROBIC_CAPACITY",
    "activityType": {
     "typeId": 1,
     "typeKey": "running",

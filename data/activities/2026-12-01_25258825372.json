@@ -56,6 +56,7 @@
   "avgVerticalOscillation": 8.30999984741211,
   "avgGroundContactTime": 254.6999969482422,
   "avgStrideLength": 107.44000244140625,
+  "vO2MaxValue": 56.0,
   "avgVerticalRatio": 7.75,
   "minElevation": -5.199999809265137,
   "maxElevation": 6.599999904632568,
@@ -173,12 +174,12 @@
   "endTimeGMT": "2026-12-01 17:29:38",
   "qualifyingDive": false,
   "activityUUID": "db86640e-8170-4535-a6d2-9d1a68ee3283",
+  "parent": false,
   "decoDive": false,
   "elevationCorrected": false,
+  "autoCalcCalories": false,
   "favorite": false,
   "pr": false,
-  "autoCalcCalories": false,
-  "parent": false,
   "manualActivity": false
  },
  "detail": {
@@ -229,20 +230,24 @@
    "activityImages": [],
    "manufacturer": "GARMIN",
    "lapCount": 12,
+   "eBikeMaxAssistModes": null,
+   "eBikeBatteryUsage": null,
+   "eBikeBatteryRemaining": null,
+   "eBikeAssistModeInfoDTOList": null,
    "hasRunPowerWindData": true,
    "calendarEventInfo": null,
    "specializedWorkoutCategories": [
     "FBT_ADAPTIVE"
    ],
    "hasMultiDayActivities": false,
+   "personalRecord": false,
+   "gcj02": false,
+   "runPowerWindDataEnabled": true,
+   "manualActivity": false,
    "autoCalcCalories": false,
    "favorite": false,
-   "elevationCorrected": false,
-   "manualActivity": false,
    "trimmed": false,
-   "runPowerWindDataEnabled": true,
-   "personalRecord": false,
-   "gcj02": false
+   "elevationCorrected": false
   },
   "summaryDTO": {
    "startTimeLocal": "2026-12-01T17:19:48.0",

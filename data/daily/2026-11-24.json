@@ -319,6 +319,7 @@
    "avgVerticalOscillation": 8.05,
    "avgGroundContactTime": 251.39999389648438,
    "avgStrideLength": 105.25,
+   "vO2MaxValue": 56.0,
    "avgVerticalRatio": 7.650000095367432,
    "minElevation": -2.5999999046325684,
    "maxElevation": 4.599999904632568,
@@ -423,13 +424,13 @@
    "endTimeGMT": "2026-11-24 17:12:39",
    "qualifyingDive": false,
    "activityUUID": "e705a5e2-abf1-4a6a-9611-f1d8ca9c7ab0",
-   "autoCalcCalories": false,
-   "elevationCorrected": false,
+   "parent": false,
    "decoDive": false,
    "pr": false,
    "favorite": false,
-   "parent": false,
-   "manualActivity": false
+   "manualActivity": false,
+   "elevationCorrected": false,
+   "autoCalcCalories": false
   }
  ]
 }

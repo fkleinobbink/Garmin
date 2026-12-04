@@ -209,12 +209,12 @@
   "endTimeGMT": "2026-12-02 18:01:07",
   "qualifyingDive": false,
   "activityUUID": "ffd83d7a-24d1-4829-ab3c-28198275ebb2",
-  "parent": false,
-  "decoDive": false,
-  "elevationCorrected": false,
   "autoCalcCalories": false,
+  "elevationCorrected": false,
   "favorite": false,
   "pr": false,
+  "parent": false,
+  "decoDive": false,
   "manualActivity": false
  },
  "detail": {
@@ -272,14 +272,14 @@
    "hasRunPowerWindData": true,
    "calendarEventInfo": null,
    "hasMultiDayActivities": false,
+   "personalRecord": false,
+   "gcj02": false,
+   "runPowerWindDataEnabled": true,
+   "manualActivity": false,
    "autoCalcCalories": false,
    "favorite": false,
-   "elevationCorrected": false,
    "trimmed": false,
-   "manualActivity": false,
-   "runPowerWindDataEnabled": true,
-   "personalRecord": false,
-   "gcj02": false
+   "elevationCorrected": false
   },
   "summaryDTO": {
    "startTimeLocal": "2026-12-02T18:36:53.0",

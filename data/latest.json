@@ -1,10 +1,30 @@
 {
- "synced_utc": "2026-12-05T14:17:09",
+ "synced_utc": "2026-12-05T23:13:13",
  "range": [
   "2026-11-22",
   "2026-12-05"
  ],
  "activities": [
+  {
+   "activityId": 25301415894,
+   "activityName": "Den Haag Hardlopen",
+   "startTimeLocal": "2026-12-05 16:00:24",
+   "distance": 4655.990234375,
+   "duration": 1719.968017578125,
+   "averageHR": 136.0,
+   "maxHR": 147.0,
+   "averageSpeed": 2.7070000171661377,
+   "elevationGain": 4.0,
+   "calories": 387.0,
+   "aerobicTrainingEffect": 2.299999952316284,
+   "anaerobicTrainingEffect": 0.0,
+   "trainingEffectLabel": "RECOVERY",
+   "activityType": {
+    "typeId": 1,
+    "typeKey": "running",
+    "parentTypeId": 17
+   }
+  },
   {
    "activityId": 25270871909,
    "activityName": "Den Haag - 2x2k 4x200m",

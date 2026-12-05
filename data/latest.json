@@ -1,8 +1,8 @@
 {
- "synced_utc": "2026-12-04T19:41:59",
+ "synced_utc": "2026-12-05T02:53:09",
  "range": [
-  "2026-11-21",
-  "2026-12-04"
+  "2026-11-22",
+  "2026-12-05"
  ],
  "activities": [
   {
@@ -159,26 +159,6 @@
    "aerobicTrainingEffect": 3.4000000953674316,
    "anaerobicTrainingEffect": 0.30000001192092896,
    "trainingEffectLabel": "AEROBIC_BASE",
-   "activityType": {
-    "typeId": 1,
-    "typeKey": "running",
-    "parentTypeId": 17
-   }
-  },
-  {
-   "activityId": 25153554765,
-   "activityName": "Amsterdam - 5k tt",
-   "startTimeLocal": "2026-11-21 15:24:57",
-   "distance": 7320.14013671875,
-   "duration": 1916.0469970703125,
-   "averageHR": 168.0,
-   "maxHR": 194.0,
-   "averageSpeed": 3.819999933242798,
-   "elevationGain": 17.0,
-   "calories": 573.0,
-   "aerobicTrainingEffect": 4.199999809265137,
-   "anaerobicTrainingEffect": 2.0,
-   "trainingEffectLabel": "VO2MAX",
    "activityType": {
     "typeId": 1,
     "typeKey": "running",

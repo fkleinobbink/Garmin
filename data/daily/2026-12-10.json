@@ -1,0 +1,295 @@
+{
+ "date": "2026-12-10",
+ "summary": {
+  "userProfileId": 132104720,
+  "totalKilocalories": 454.0,
+  "activeKilocalories": 53.0,
+  "bmrKilocalories": 401.0,
+  "consumedKilocalories": null,
+  "remainingKilocalories": null,
+  "totalSteps": 629,
+  "netCalorieGoal": null,
+  "totalDistanceMeters": 535,
+  "wellnessDistanceMeters": 535,
+  "userDailySummaryId": 132104720,
+  "calendarDate": "2026-12-10",
+  "uuid": "63b7a4082c464285a70aa348cea1a7ae",
+  "dailyStepGoal": 7800,
+  "wellnessStartTimeGmt": "2026-12-09T23:00:00.0",
+  "wellnessStartTimeLocal": "2026-12-10T00:00:00.0",
+  "wellnessEndTimeGmt": "2026-12-10T03:13:00.0",
+  "wellnessEndTimeLocal": "2026-12-10T04:13:00.0",
+  "durationInMilliseconds": 15180000,
+  "wellnessDescription": null,
+  "highlyActiveSeconds": 9,
+  "activeSeconds": 564,
+  "sedentarySeconds": 3687,
+  "sleepingSeconds": 10920,
+  "includesWellnessData": true,
+  "includesActivityData": false,
+  "includesCalorieConsumedData": false,
+  "moderateIntensityMinutes": 0,
+  "vigorousIntensityMinutes": 0,
+  "floorsAscendedInMeters": 0.0,
+  "floorsDescendedInMeters": 0.0,
+  "floorsAscended": 0.0,
+  "floorsDescended": 0.0,
+  "intensityMinutesGoal": 150,
+  "userFloorsAscendedGoal": 10,
+  "minHeartRate": 62,
+  "maxHeartRate": 119,
+  "restingHeartRate": 55,
+  "lastSevenDaysAvgRestingHeartRate": 52,
+  "source": "GARMIN",
+  "averageStressLevel": 39,
+  "maxStressLevel": 95,
+  "stressDuration": 11220,
+  "restStressDuration": 2760,
+  "activityStressDuration": 540,
+  "uncategorizedStressDuration": 600,
+  "totalStressDuration": 15120,
+  "lowStressDuration": 7800,
+  "mediumStressDuration": 2580,
+  "highStressDuration": 840,
+  "stressPercentage": 74.21,
+  "restStressPercentage": 18.25,
+  "activityStressPercentage": 3.57,
+  "uncategorizedStressPercentage": 3.97,
+  "lowStressPercentage": 51.59,
+  "mediumStressPercentage": 17.06,
+  "highStressPercentage": 5.56,
+  "stressQualifier": "UNKNOWN",
+  "measurableAwakeDuration": 3660,
+  "measurableAsleepDuration": 10860,
+  "lastSyncTimestampGMT": "2026-12-10T07:32:20.710",
+  "minAvgHeartRate": 62,
+  "maxAvgHeartRate": 117,
+  "bodyBatteryChargedValue": 17,
+  "bodyBatteryDrainedValue": 5,
+  "bodyBatteryHighestValue": 35,
+  "bodyBatteryLowestValue": 18,
+  "bodyBatteryMostRecentValue": 35,
+  "bodyBatteryDuringSleep": 17,
+  "bodyBatteryAtWakeTime": 35,
+  "bodyBatteryVersion": 3.0,
+  "abnormalHeartRateAlertsCount": null,
+  "averageSpo2": null,
+  "lowestSpo2": null,
+  "latestSpo2": null,
+  "latestSpo2ReadingTimeGmt": null,
+  "latestSpo2ReadingTimeLocal": null,
+  "averageMonitoringEnvironmentAltitude": 39.0,
+  "bodyBatteryDynamicFeedbackEvent": {
+   "eventTimestampGmt": "2026-12-10T03:07:14",
+   "bodyBatteryLevel": "LOW",
+   "feedbackShortType": null,
+   "feedbackLongType": "EARLY_MORNING_LOW_SHORT_SLEEP_POOR_RECOVERY_SCORE_SLEEP_DURATION"
+  },
+  "endOfDayBodyBatteryDynamicFeedbackEvent": {
+   "eventTimestampGmt": "2026-12-10T01:29:24",
+   "bodyBatteryLevel": "HIGH",
+   "feedbackShortType": "SLEEP_TIME_PASSED_RECOVERING_AND_INACTIVE",
+   "feedbackLongType": "SLEEP_TIME_PASSED_RECOVERING_AND_INACTIVE"
+  },
+  "bodyBatteryActivityEventList": [
+   {
+    "eventType": "SLEEP",
+    "eventStartTimeGmt": "2026-12-09T23:54:03",
+    "timezoneOffset": 3600000,
+    "durationInMilliseconds": 10920000,
+    "bodyBatteryImpact": 17,
+    "feedbackType": "NONE",
+    "shortFeedback": "NONE",
+    "deviceId": 3527883467,
+    "activityName": null,
+    "activityType": null,
+    "activityId": null,
+    "eventUpdateTimeGmt": "2026-12-10T03:04:26"
+   }
+  ],
+  "avgWakingRespirationValue": 16.0,
+  "highestRespirationValue": 20.0,
+  "lowestRespirationValue": 12.0,
+  "latestRespirationValue": 17.0,
+  "latestRespirationTimeGMT": "2026-12-10T03:03:00.0",
+  "respirationAlgorithmVersion": 200
+ },
+ "sleep": {
+  "id": 1796860443000,
+  "userProfilePK": 132104720,
+  "calendarDate": "2026-12-10",
+  "sleepTimeSeconds": 10680,
+  "napTimeSeconds": 0,
+  "sleepWindowConfirmed": true,
+  "sleepWindowConfirmationType": "enhanced_confirmed_final",
+  "sleepStartTimestampGMT": 1796860443000,
+  "sleepEndTimestampGMT": 1796871363000,
+  "sleepStartTimestampLocal": 1796864043000,
+  "sleepEndTimestampLocal": 1796874963000,
+  "autoSleepStartTimestampGMT": null,
+  "autoSleepEndTimestampGMT": null,
+  "sleepQualityTypePK": null,
+  "sleepResultTypePK": null,
+  "unmeasurableSleepSeconds": 0,
+  "deepSleepSeconds": 6780,
+  "lightSleepSeconds": 2880,
+  "remSleepSeconds": 1020,
+  "awakeSleepSeconds": 240,
+  "deviceRemCapable": true,
+  "retro": false,
+  "sleepFromDevice": true,
+  "averageRespirationValue": 16.0,
+  "lowestRespirationValue": 12.0,
+  "highestRespirationValue": 19.0,
+  "awakeCount": 0,
+  "avgSleepStress": 31.0,
+  "ageGroup": "ADULT",
+  "avgHeartRate": 68.0,
+  "sleepScoreFeedback": "NEGATIVE_SHORT_AND_POOR_STRUCTURE",
+  "sleepScoreInsight": "NEGATIVE_LATE_BED_TIME",
+  "sleepScorePersonalizedInsight": "STRESS_NEG_POOR_SLEEP_STRESSFUL_EVENING",
+  "sleepScores": {
+   "totalDuration": {
+    "qualifierKey": "POOR",
+    "optimalStart": 28800.0,
+    "optimalEnd": 28800.0
+   },
+   "stress": {
+    "qualifierKey": "POOR",
+    "optimalStart": 0.0,
+    "optimalEnd": 15.0
+   },
+   "awakeCount": {
+    "qualifierKey": "EXCELLENT",
+    "optimalStart": 0.0,
+    "optimalEnd": 1.0
+   },
+   "overall": {
+    "value": 34,
+    "qualifierKey": "POOR"
+   },
+   "remPercentage": {
+    "value": 10,
+    "qualifierKey": "INVALID",
+    "optimalStart": 21.0,
+    "optimalEnd": 31.0,
+    "idealStartInSeconds": 2242.8,
+    "idealEndInSeconds": 3310.8
+   },
+   "restlessness": {
+    "qualifierKey": "EXCELLENT",
+    "optimalStart": 0.0,
+    "optimalEnd": 5.0
+   },
+   "lightPercentage": {
+    "value": 27,
+    "qualifierKey": "INVALID",
+    "optimalStart": 30.0,
+    "optimalEnd": 64.0,
+    "idealStartInSeconds": 3204.0,
+    "idealEndInSeconds": 6835.2
+   },
+   "deepPercentage": {
+    "value": 63,
+    "qualifierKey": "INVALID",
+    "optimalStart": 16.0,
+    "optimalEnd": 33.0,
+    "idealStartInSeconds": 1708.8,
+    "idealEndInSeconds": 3524.4
+   }
+  },
+  "sleepVersion": 2,
+  "sleepNeed": {
+   "userProfilePk": 132104720,
+   "calendarDate": "2026-12-10",
+   "deviceId": 3527883467,
+   "timestampGmt": "2026-12-09T06:50:03",
+   "baseline": 480,
+   "actual": 480,
+   "feedback": "NO_CHANGE_NO_ADJUSTMENTS",
+   "trainingFeedback": "NO_CHANGE",
+   "sleepHistoryAdjustment": "NO_DATA",
+   "hrvAdjustment": "NO_DATA",
+   "napAdjustment": "NO_CHANGE",
+   "displayedForTheDay": false,
+   "preferredActivityTracker": true
+  },
+  "nextSleepNeed": {
+   "userProfilePk": 132104720,
+   "calendarDate": "2026-12-11",
+   "deviceId": 3527883467,
+   "timestampGmt": "2026-12-10T03:04:27",
+   "baseline": 480,
+   "actual": 480,
+   "feedback": "NO_CHANGE_NO_ADJUSTMENTS",
+   "trainingFeedback": "NO_CHANGE",
+   "sleepHistoryAdjustment": "NO_CHANGE",
+   "hrvAdjustment": "NO_DATA",
+   "napAdjustment": "NO_CHANGE",
+   "displayedForTheDay": false,
+   "preferredActivityTracker": true
+  }
+ },
+ "hrv": {
+  "hrvSummaries": [
+   {
+    "calendarDate": "2026-12-10",
+    "weeklyAvg": null,
+    "lastNightAvg": 44,
+    "lastNight5MinHigh": 54,
+    "baseline": null,
+    "status": "NONE",
+    "feedbackPhrase": "ONBOARDING_1",
+    "createTimeStamp": "2026-12-10T03:04:47.382"
+   }
+  ],
+  "userProfilePk": 132104720
+ },
+ "body_battery": [
+  {
+   "date": "2026-12-10",
+   "charged": 17,
+   "drained": 5,
+   "startTimestampGMT": "2026-12-09T23:00:00.0",
+   "endTimestampGMT": "2026-12-10T03:13:00.0",
+   "startTimestampLocal": "2026-12-10T00:00:00.0",
+   "endTimestampLocal": "2026-12-10T04:13:00.0",
+   "bodyBatteryDynamicFeedbackEvent": {
+    "eventTimestampGmt": "2026-12-10T03:07:14.0",
+    "bodyBatteryLevel": "LOW",
+    "feedbackShortType": null,
+    "feedbackLongType": "EARLY_MORNING_LOW_SHORT_SLEEP_POOR_RECOVERY_SCORE_SLEEP_DURATION"
+   },
+   "bodyBatteryActivityEvent": [
+    {
+     "eventType": "SLEEP",
+     "eventStartTimeGmt": "2026-12-09T23:54:03.0",
+     "timezoneOffset": 3600000,
+     "durationInMilliseconds": 10920000,
+     "bodyBatteryImpact": 17,
+     "feedbackType": "NONE",
+     "shortFeedback": "NONE"
+    }
+   ],
+   "endOfDayBodyBatteryDynamicFeedbackEvent": {
+    "eventTimestampGmt": "2026-12-10T01:29:24.0",
+    "bodyBatteryLevel": "HIGH",
+    "feedbackShortType": "SLEEP_TIME_PASSED_RECOVERING_AND_INACTIVE",
+    "feedbackLongType": "SLEEP_TIME_PASSED_RECOVERING_AND_INACTIVE"
+   }
+  }
+ ],
+ "stress": [
+  {
+   "calendarDate": "2026-12-10",
+   "values": {
+    "highStressDuration": 840,
+    "lowStressDuration": 7800,
+    "overallStressLevel": 39,
+    "restStressDuration": 2760,
+    "mediumStressDuration": 2580
+   }
+  }
+ ],
+ "activities": []
+}

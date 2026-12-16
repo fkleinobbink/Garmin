@@ -1,44 +1,11 @@
 {
- "synced_utc": "2026-12-16T15:56:19",
+ "synced_utc": "2026-12-16T23:25:33",
  "range": [
   "2026-12-03",
   "2026-12-16"
  ],
- "activities": [
-  {
-   "activityId": 25301415894,
-   "activityName": "Den Haag Hardlopen",
-   "startTimeLocal": "2026-12-05 16:00:24",
-   "distance": 4655.990234375,
-   "duration": 1719.968017578125,
-   "averageHR": 136.0,
-   "maxHR": 147.0,
-   "averageSpeed": 2.7070000171661377,
-   "elevationGain": 4.0,
-   "calories": 387.0,
-   "aerobicTrainingEffect": 2.299999952316284,
-   "anaerobicTrainingEffect": 0.0,
-   "trainingEffectLabel": "RECOVERY",
-   "activityType": {
-    "typeId": 1,
-    "typeKey": "running",
-    "parentTypeId": 17
-   }
-  }
- ],
+ "activities": [],
  "hrv": {
-  "hrvSummaries": [
-   {
-    "calendarDate": "2026-12-10",
-    "weeklyAvg": null,
-    "lastNightAvg": 44,
-    "lastNight5MinHigh": 54,
-    "baseline": null,
-    "status": "NONE",
-    "feedbackPhrase": "ONBOARDING_1",
-    "createTimeStamp": "2026-12-10T03:04:47.382"
-   }
-  ],
-  "userProfilePk": 132104720
+  "error": "ToolError: POST https://personal.connectapi.garmin.com/personalapitoken-service/personal-api/personal-api-key/token returned HTTP 500. Garmin's servers had a problem; try again later."
  }
 }

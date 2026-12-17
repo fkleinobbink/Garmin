@@ -1,11 +1,63 @@
 {
- "synced_utc": "2026-12-16T23:25:33",
+ "synced_utc": "2026-12-17T11:38:12",
  "range": [
-  "2026-12-03",
-  "2026-12-16"
+  "2026-12-04",
+  "2026-12-17"
  ],
- "activities": [],
+ "activities": [
+  {
+   "activityId": 25418299663,
+   "activityName": "Indoorcycling",
+   "startTimeLocal": "2026-12-16 20:27:30",
+   "distance": 0.0,
+   "duration": 4319.26513671875,
+   "averageHR": 142.0,
+   "maxHR": 156.0,
+   "averageSpeed": 0.0,
+   "calories": 938.0,
+   "aerobicTrainingEffect": 3.200000047683716,
+   "anaerobicTrainingEffect": 0.20000000298023224,
+   "trainingEffectLabel": "AEROBIC_BASE",
+   "activityType": {
+    "typeId": 25,
+    "typeKey": "indoor_cycling",
+    "parentTypeId": 2
+   }
+  },
+  {
+   "activityId": 25301415894,
+   "activityName": "Den Haag Hardlopen",
+   "startTimeLocal": "2026-12-05 16:00:24",
+   "distance": 4655.990234375,
+   "duration": 1719.968017578125,
+   "averageHR": 136.0,
+   "maxHR": 147.0,
+   "averageSpeed": 2.7070000171661377,
+   "elevationGain": 4.0,
+   "calories": 387.0,
+   "aerobicTrainingEffect": 2.299999952316284,
+   "anaerobicTrainingEffect": 0.0,
+   "trainingEffectLabel": "RECOVERY",
+   "activityType": {
+    "typeId": 1,
+    "typeKey": "running",
+    "parentTypeId": 17
+   }
+  }
+ ],
  "hrv": {
-  "error": "ToolError: POST https://personal.connectapi.garmin.com/personalapitoken-service/personal-api/personal-api-key/token returned HTTP 500. Garmin's servers had a problem; try again later."
+  "hrvSummaries": [
+   {
+    "calendarDate": "2026-12-10",
+    "weeklyAvg": null,
+    "lastNightAvg": 44,
+    "lastNight5MinHigh": 54,
+    "baseline": null,
+    "status": "NONE",
+    "feedbackPhrase": "ONBOARDING_1",
+    "createTimeStamp": "2026-12-10T03:04:47.382"
+   }
+  ],
+  "userProfilePk": 132104720
  }
 }

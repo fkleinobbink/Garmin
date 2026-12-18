@@ -61,7 +61,7 @@
   "stressQualifier": "UNKNOWN",
   "measurableAwakeDuration": 6300,
   "measurableAsleepDuration": 0,
-  "lastSyncTimestampGMT": "2026-12-17T20:01:12.377",
+  "lastSyncTimestampGMT": null,
   "minAvgHeartRate": 58,
   "maxAvgHeartRate": 161,
   "bodyBatteryChargedValue": 0,
@@ -273,13 +273,13 @@
    "endTimeGMT": "2026-12-17 17:48:47",
    "qualifyingDive": false,
    "activityUUID": "45b998b2-0996-45f8-bcb2-3e99b645c406",
-   "elevationCorrected": false,
-   "autoCalcCalories": false,
    "pr": false,
    "favorite": false,
    "decoDive": false,
-   "manualActivity": false,
-   "parent": false
+   "elevationCorrected": false,
+   "autoCalcCalories": false,
+   "parent": false,
+   "manualActivity": false
   }
  ]
 }

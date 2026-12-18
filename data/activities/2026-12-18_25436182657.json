@@ -1,0 +1,171 @@
+{
+ "summary": {
+  "activityId": 25436182657,
+  "activityName": "Indoorcycling",
+  "startTimeLocal": "2026-12-18 17:23:18",
+  "startTimeGMT": "2026-12-18 16:23:18",
+  "activityType": {
+   "typeId": 25,
+   "typeKey": "indoor_cycling",
+   "parentTypeId": 2
+  },
+  "eventType": {
+   "typeId": 9,
+   "typeKey": "uncategorized"
+  },
+  "isFavorite": false,
+  "isPR": false,
+  "isAutoCalcCalories": false,
+  "isParent": false,
+  "distance": 0.0,
+  "duration": 3600.501953125,
+  "elapsedDuration": 3600.501953125,
+  "movingDuration": 0.0,
+  "averageSpeed": 0.0,
+  "hasImages": false,
+  "ownerId": 132104720,
+  "ownerDisplayName": "1e6da4dd-f248-455b-bf49-83278fe0e391",
+  "ownerFullName": "Floris",
+  "ownerProfileImageUrlSmall": "https://s3.amazonaws.com/garmin-connect-prod/profile_images/ccf5c69f-a3bb-4a8d-bccf-9e539bcc568f-prth.png",
+  "ownerProfileImageUrlMedium": "https://s3.amazonaws.com/garmin-connect-prod/profile_images/ccf5c69f-a3bb-4a8d-bccf-9e539bcc568f-prfr.png",
+  "ownerProfileImageUrlLarge": "https://s3.amazonaws.com/garmin-connect-prod/profile_images/ccf5c69f-a3bb-4a8d-bccf-9e539bcc568f-prof.png",
+  "calories": 901.0,
+  "bmrCalories": 95.0,
+  "averageHR": 148.0,
+  "maxHR": 163.0,
+  "privacy": {
+   "typeId": 2,
+   "typeKey": "private"
+  },
+  "hasVideo": false,
+  "beginTimestamp": 1797610998000,
+  "sportTypeId": 2,
+  "aerobicTrainingEffect": 3.5999999046325684,
+  "anaerobicTrainingEffect": 0.0,
+  "isElevationCorrected": false,
+  "isDecoDive": false,
+  "summarizedDiveInfo": {
+   "summarizedDiveGases": []
+  },
+  "manufacturer": "GARMIN",
+  "lapCount": 1,
+  "waterEstimated": 1000.0,
+  "trainingEffectLabel": "AEROBIC_BASE",
+  "activityTrainingLoad": 121.22567749023438,
+  "minActivityLapDuration": 3600.501953125,
+  "aerobicTrainingEffectMessage": "IMPROVING_AEROBIC_ENDURANCE_9",
+  "anaerobicTrainingEffectMessage": "NO_ANAEROBIC_BENEFIT_0",
+  "splitSummaries": [],
+  "isManualActivity": false,
+  "moderateIntensityMinutes": 0,
+  "vigorousIntensityMinutes": 57,
+  "differenceBodyBattery": -14,
+  "hrTimeInZone_1": 18.0,
+  "hrTimeInZone_2": 335.002,
+  "hrTimeInZone_3": 2263.122,
+  "hrTimeInZone_4": 980.003,
+  "hrTimeInZone_5": 0.0,
+  "endTimeGMT": "2026-12-18 17:23:18",
+  "qualifyingDive": false,
+  "activityUUID": "3fd25002-f7ef-452f-aabe-4ac6c9f187b1",
+  "elevationCorrected": false,
+  "autoCalcCalories": false,
+  "pr": false,
+  "favorite": false,
+  "decoDive": false,
+  "manualActivity": false,
+  "parent": false
+ },
+ "detail": {
+  "activityId": 25436182657,
+  "activityUUID": {
+   "uuid": "3fd25002-f7ef-452f-aabe-4ac6c9f187b1"
+  },
+  "activityName": "Indoorcycling",
+  "userProfileId": 132104720,
+  "isMultiSportParent": false,
+  "activityTypeDTO": {
+   "typeId": 25,
+   "typeKey": "indoor_cycling",
+   "parentTypeId": 2
+  },
+  "eventTypeDTO": {
+   "typeId": 9,
+   "typeKey": "uncategorized"
+  },
+  "accessControlRuleDTO": {
+   "typeId": 2,
+   "typeKey": "private"
+  },
+  "timeZoneUnitDTO": {
+   "timeZone": "Europe/Paris"
+  },
+  "metadataDTO": {
+   "isOriginal": true,
+   "fileFormat": {
+    "formatId": 7,
+    "formatKey": "fit"
+   },
+   "lastUpdateDate": "2026-12-18T17:46:02.0",
+   "uploadedDate": "2026-12-18T17:46:02.0",
+   "videoUrl": null,
+   "userInfoDto": {
+    "userProfilePk": 132104720,
+    "displayname": "1e6da4dd-f248-455b-bf49-83278fe0e391",
+    "fullname": "Floris",
+    "profileImageUrlLarge": "https://s3.amazonaws.com/garmin-connect-prod/profile_images/ccf5c69f-a3bb-4a8d-bccf-9e539bcc568f-prof.png",
+    "profileImageUrlMedium": "https://s3.amazonaws.com/garmin-connect-prod/profile_images/ccf5c69f-a3bb-4a8d-bccf-9e539bcc568f-prfr.png",
+    "profileImageUrlSmall": "https://s3.amazonaws.com/garmin-connect-prod/profile_images/ccf5c69f-a3bb-4a8d-bccf-9e539bcc568f-prth.png"
+   },
+   "childIds": [],
+   "childActivityTypes": [],
+   "sensors": null,
+   "activityImages": [],
+   "manufacturer": "GARMIN",
+   "lapCount": 1,
+   "eBikeMaxAssistModes": null,
+   "eBikeBatteryUsage": null,
+   "eBikeBatteryRemaining": null,
+   "eBikeAssistModeInfoDTOList": null,
+   "hasRunPowerWindData": null,
+   "calendarEventInfo": null,
+   "hasMultiDayActivities": false,
+   "personalRecord": false,
+   "trimmed": false,
+   "autoCalcCalories": false,
+   "favorite": false,
+   "elevationCorrected": false,
+   "manualActivity": false,
+   "runPowerWindDataEnabled": null,
+   "gcj02": false
+  },
+  "summaryDTO": {
+   "startTimeLocal": "2026-12-18T17:23:18.0",
+   "startTimeGMT": "2026-12-18T16:23:18.0",
+   "distance": 0.0,
+   "duration": 3600.502,
+   "movingDuration": 0.0,
+   "elapsedDuration": 3600.502,
+   "averageSpeed": 0.0,
+   "calories": 901.0,
+   "bmrCalories": 95.0,
+   "averageHR": 148.0,
+   "maxHR": 163.0,
+   "minHR": 89.0,
+   "trainingEffect": 3.5999999046325684,
+   "anaerobicTrainingEffect": 0.0,
+   "aerobicTrainingEffectMessage": "IMPROVING_AEROBIC_ENDURANCE_9",
+   "anaerobicTrainingEffectMessage": "NO_ANAEROBIC_BENEFIT_0",
+   "waterEstimated": 1000.0,
+   "trainingEffectLabel": "AEROBIC_BASE",
+   "activityTrainingLoad": 121.22567749023438,
+   "minActivityLapDuration": 3600.502,
+   "directWorkoutFeel": 50,
+   "directWorkoutRpe": 50,
+   "moderateIntensityMinutes": 0,
+   "vigorousIntensityMinutes": 57,
+   "recoveryHeartRate": 21,
+   "differenceBodyBattery": -14
+  }
+ }
+}

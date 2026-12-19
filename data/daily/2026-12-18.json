@@ -2,9 +2,9 @@
  "date": "2026-12-18",
  "summary": {
   "userProfileId": 132104720,
-  "totalKilocalories": 3222.0,
+  "totalKilocalories": 3662.0,
   "activeKilocalories": 1377.0,
-  "bmrKilocalories": 1845.0,
+  "bmrKilocalories": 2285.0,
   "consumedKilocalories": null,
   "remainingKilocalories": null,
   "totalSteps": 8372,
@@ -17,13 +17,13 @@
   "dailyStepGoal": 7800,
   "wellnessStartTimeGmt": "2026-12-17T23:00:00.0",
   "wellnessStartTimeLocal": "2026-12-18T00:00:00.0",
-  "wellnessEndTimeGmt": "2026-12-18T18:23:00.0",
-  "wellnessEndTimeLocal": "2026-12-18T19:23:00.0",
-  "durationInMilliseconds": 69780000,
+  "wellnessEndTimeGmt": "2026-12-18T23:00:00.0",
+  "wellnessEndTimeLocal": "2026-12-19T00:00:00.0",
+  "durationInMilliseconds": 86400000,
   "wellnessDescription": null,
   "highlyActiveSeconds": 224,
   "activeSeconds": 5257,
-  "sedentarySeconds": 64299,
+  "sedentarySeconds": 80919,
   "sleepingSeconds": 0,
   "includesWellnessData": true,
   "includesActivityData": true,
@@ -46,18 +46,18 @@
   "stressDuration": 4560,
   "restStressDuration": 17940,
   "activityStressDuration": 8580,
-  "uncategorizedStressDuration": 38700,
-  "totalStressDuration": 69780,
+  "uncategorizedStressDuration": 55320,
+  "totalStressDuration": 86400,
   "lowStressDuration": 3360,
   "mediumStressDuration": 840,
   "highStressDuration": 360,
-  "stressPercentage": 6.53,
-  "restStressPercentage": 25.71,
-  "activityStressPercentage": 12.3,
-  "uncategorizedStressPercentage": 55.46,
-  "lowStressPercentage": 4.82,
-  "mediumStressPercentage": 1.2,
-  "highStressPercentage": 0.52,
+  "stressPercentage": 5.28,
+  "restStressPercentage": 20.76,
+  "activityStressPercentage": 9.93,
+  "uncategorizedStressPercentage": 64.03,
+  "lowStressPercentage": 3.89,
+  "mediumStressPercentage": 0.97,
+  "highStressPercentage": 0.42,
   "stressQualifier": "CALM_AWAKE",
   "measurableAwakeDuration": 31080,
   "measurableAsleepDuration": 0,
@@ -78,12 +78,12 @@
   "latestSpo2": null,
   "latestSpo2ReadingTimeGmt": null,
   "latestSpo2ReadingTimeLocal": null,
-  "averageMonitoringEnvironmentAltitude": 40.0,
+  "averageMonitoringEnvironmentAltitude": 42.0,
   "bodyBatteryDynamicFeedbackEvent": {
-   "eventTimestampGmt": "2026-12-18T17:46:33",
+   "eventTimestampGmt": "2026-12-18T21:00:14",
    "bodyBatteryLevel": "HIGH",
-   "feedbackShortType": "DAY_RECOVERING_AND_INTENSIVE_EXERCISE",
-   "feedbackLongType": "DAY_RECOVERING_AND_INTENSIVE_EXERCISE"
+   "feedbackShortType": "SLEEP_PREPARATION_NOT_STRESS_DATA_AND_INTENSIVE_EXERCISE",
+   "feedbackLongType": "SLEEP_PREPARATION_NOT_STRESS_DATA_AND_INTENSIVE_EXERCISE"
   },
   "bodyBatteryActivityEventList": [
    {
@@ -211,14 +211,14 @@
    "charged": 6,
    "drained": 42,
    "startTimestampGMT": "2026-12-17T23:00:00.0",
-   "endTimestampGMT": "2026-12-18T18:23:00.0",
+   "endTimestampGMT": "2026-12-18T23:00:00.0",
    "startTimestampLocal": "2026-12-18T00:00:00.0",
-   "endTimestampLocal": "2026-12-18T19:23:00.0",
+   "endTimestampLocal": "2026-12-19T00:00:00.0",
    "bodyBatteryDynamicFeedbackEvent": {
-    "eventTimestampGmt": "2026-12-18T17:46:33.0",
+    "eventTimestampGmt": "2026-12-18T21:00:14.0",
     "bodyBatteryLevel": "HIGH",
-    "feedbackShortType": "DAY_RECOVERING_AND_INTENSIVE_EXERCISE",
-    "feedbackLongType": "DAY_RECOVERING_AND_INTENSIVE_EXERCISE"
+    "feedbackShortType": "SLEEP_PREPARATION_NOT_STRESS_DATA_AND_INTENSIVE_EXERCISE",
+    "feedbackLongType": "SLEEP_PREPARATION_NOT_STRESS_DATA_AND_INTENSIVE_EXERCISE"
    },
    "bodyBatteryActivityEvent": [
     {
@@ -344,11 +344,11 @@
    "activityUUID": "3fd25002-f7ef-452f-aabe-4ac6c9f187b1",
    "pr": false,
    "favorite": false,
-   "autoCalcCalories": false,
-   "elevationCorrected": false,
-   "manualActivity": false,
    "decoDive": false,
-   "parent": false
+   "elevationCorrected": false,
+   "autoCalcCalories": false,
+   "parent": false,
+   "manualActivity": false
   }
  ]
 }

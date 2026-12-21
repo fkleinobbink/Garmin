@@ -1,0 +1,148 @@
+{
+ "summary": {
+  "activityId": 25466387179,
+  "activityName": "Fietsen zonder horloge ",
+  "startTimeLocal": "2026-12-21 16:59:18",
+  "startTimeGMT": "2026-12-21 15:59:18",
+  "activityType": {
+   "typeId": 25,
+   "typeKey": "indoor_cycling",
+   "parentTypeId": 2
+  },
+  "eventType": {
+   "typeId": 9,
+   "typeKey": "uncategorized"
+  },
+  "isFavorite": false,
+  "isPR": false,
+  "isAutoCalcCalories": true,
+  "isParent": false,
+  "distance": 0.0,
+  "duration": 3600.0,
+  "elapsedDuration": 3600.0,
+  "averageSpeed": 0.0,
+  "hasImages": false,
+  "ownerId": 132104720,
+  "ownerDisplayName": "1e6da4dd-f248-455b-bf49-83278fe0e391",
+  "ownerFullName": "Floris",
+  "ownerProfileImageUrlSmall": "https://s3.amazonaws.com/garmin-connect-prod/profile_images/ccf5c69f-a3bb-4a8d-bccf-9e539bcc568f-prth.png",
+  "ownerProfileImageUrlMedium": "https://s3.amazonaws.com/garmin-connect-prod/profile_images/ccf5c69f-a3bb-4a8d-bccf-9e539bcc568f-prfr.png",
+  "ownerProfileImageUrlLarge": "https://s3.amazonaws.com/garmin-connect-prod/profile_images/ccf5c69f-a3bb-4a8d-bccf-9e539bcc568f-prof.png",
+  "calories": 664.0,
+  "bmrCalories": 83.0,
+  "averageHR": 149.0,
+  "privacy": {
+   "typeId": 2,
+   "typeKey": "private"
+  },
+  "hasVideo": false,
+  "beginTimestamp": 1797868758886,
+  "sportTypeId": 2,
+  "isElevationCorrected": false,
+  "maxDepth": 0.0,
+  "avgDepth": 0.0,
+  "surfaceInterval": 0.0,
+  "isDecoDive": false,
+  "summarizedDiveInfo": {
+   "summarizedDiveGases": []
+  },
+  "floorsDescended": 0.0,
+  "manufacturer": "GARMIN",
+  "bottomTime": 0.0,
+  "lapCount": 1,
+  "minActivityLapDuration": 0.0,
+  "splitSummaries": [],
+  "isManualActivity": true,
+  "endTimeGMT": "2026-12-21 16:59:18",
+  "qualifyingDive": false,
+  "activityUUID": "77293d54-7bf3-4cde-8dd0-80ab485f15e6",
+  "autoCalcCalories": true,
+  "elevationCorrected": false,
+  "parent": false,
+  "decoDive": false,
+  "favorite": false,
+  "pr": false,
+  "manualActivity": true
+ },
+ "detail": {
+  "activityId": 25466387179,
+  "activityUUID": {
+   "uuid": "77293d54-7bf3-4cde-8dd0-80ab485f15e6"
+  },
+  "activityName": "Fietsen zonder horloge ",
+  "userProfileId": 132104720,
+  "isMultiSportParent": false,
+  "activityTypeDTO": {
+   "typeId": 25,
+   "typeKey": "indoor_cycling",
+   "parentTypeId": 2
+  },
+  "eventTypeDTO": {
+   "typeId": 9,
+   "typeKey": "uncategorized"
+  },
+  "accessControlRuleDTO": {
+   "typeId": 2,
+   "typeKey": "private"
+  },
+  "timeZoneUnitDTO": {
+   "timeZone": "Europe/Paris"
+  },
+  "metadataDTO": {
+   "isOriginal": true,
+   "fileFormat": {
+    "formatId": 7,
+    "formatKey": "fit"
+   },
+   "lastUpdateDate": "2026-12-21T20:01:06.0",
+   "uploadedDate": "2026-12-21T20:01:05.0",
+   "videoUrl": null,
+   "userInfoDto": {
+    "userProfilePk": 132104720,
+    "displayname": "1e6da4dd-f248-455b-bf49-83278fe0e391",
+    "fullname": "Floris",
+    "profileImageUrlLarge": "https://s3.amazonaws.com/garmin-connect-prod/profile_images/ccf5c69f-a3bb-4a8d-bccf-9e539bcc568f-prof.png",
+    "profileImageUrlMedium": "https://s3.amazonaws.com/garmin-connect-prod/profile_images/ccf5c69f-a3bb-4a8d-bccf-9e539bcc568f-prfr.png",
+    "profileImageUrlSmall": "https://s3.amazonaws.com/garmin-connect-prod/profile_images/ccf5c69f-a3bb-4a8d-bccf-9e539bcc568f-prth.png"
+   },
+   "childIds": [],
+   "childActivityTypes": [],
+   "sensors": null,
+   "activityImages": [],
+   "manufacturer": "GARMIN",
+   "lapCount": 1,
+   "eBikeMaxAssistModes": null,
+   "eBikeBatteryUsage": null,
+   "eBikeBatteryRemaining": null,
+   "eBikeAssistModeInfoDTOList": null,
+   "hasRunPowerWindData": null,
+   "calendarEventInfo": null,
+   "hasMultiDayActivities": false,
+   "personalRecord": false,
+   "trimmed": false,
+   "autoCalcCalories": true,
+   "favorite": false,
+   "elevationCorrected": false,
+   "manualActivity": true,
+   "runPowerWindDataEnabled": null,
+   "gcj02": false
+  },
+  "summaryDTO": {
+   "startTimeLocal": "2026-12-21T16:59:18.886",
+   "startTimeGMT": "2026-12-21T15:59:18.886",
+   "distance": 0.0,
+   "duration": 3600.0,
+   "elapsedDuration": 3600.0,
+   "averageSpeed": 0.0,
+   "calories": 664.0,
+   "bmrCalories": 83.0,
+   "averageHR": 149.0,
+   "maxDepth": 0.0,
+   "averageDepth": 0.0,
+   "surfaceInterval": 0.0,
+   "bottomTime": 0.0,
+   "floorsDescended": 0.0,
+   "minActivityLapDuration": 0.0
+  }
+ }
+}

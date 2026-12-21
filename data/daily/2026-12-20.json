@@ -331,12 +331,12 @@
    "endTimeGMT": "2026-12-20 15:33:10",
    "qualifyingDive": false,
    "activityUUID": "71434d79-b4d5-40fd-be7f-fa3acb24a817",
+   "elevationCorrected": false,
+   "autoCalcCalories": false,
    "pr": false,
    "favorite": false,
-   "autoCalcCalories": false,
-   "elevationCorrected": false,
-   "manualActivity": false,
    "decoDive": false,
+   "manualActivity": false,
    "parent": false
   }
  ]

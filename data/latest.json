@@ -1,10 +1,25 @@
 {
- "synced_utc": "2026-12-21T12:54:29",
+ "synced_utc": "2026-12-21T23:32:59",
  "range": [
   "2026-12-08",
   "2026-12-21"
  ],
  "activities": [
+  {
+   "activityId": 25466387179,
+   "activityName": "Fietsen zonder horloge ",
+   "startTimeLocal": "2026-12-21 16:59:18",
+   "distance": 0.0,
+   "duration": 3600.0,
+   "averageHR": 149.0,
+   "averageSpeed": 0.0,
+   "calories": 664.0,
+   "activityType": {
+    "typeId": 25,
+    "typeKey": "indoor_cycling",
+    "parentTypeId": 2
+   }
+  },
   {
    "activityId": 25454859905,
    "activityName": "Indoorcycling",

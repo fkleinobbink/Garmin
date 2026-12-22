@@ -343,12 +343,12 @@
    "qualifyingDive": false,
    "activityUUID": "3fd25002-f7ef-452f-aabe-4ac6c9f187b1",
    "pr": false,
-   "favorite": false,
+   "decoDive": false,
+   "manualActivity": false,
+   "parent": false,
    "autoCalcCalories": false,
    "elevationCorrected": false,
-   "manualActivity": false,
-   "decoDive": false,
-   "parent": false
+   "favorite": false
   }
  ]
 }

@@ -57,12 +57,12 @@
   "qualifyingDive": false,
   "activityUUID": "77293d54-7bf3-4cde-8dd0-80ab485f15e6",
   "pr": false,
-  "manualActivity": true,
-  "parent": false,
-  "decoDive": false,
-  "elevationCorrected": false,
+  "favorite": false,
   "autoCalcCalories": true,
-  "favorite": false
+  "elevationCorrected": false,
+  "manualActivity": true,
+  "decoDive": false,
+  "parent": false
  },
  "detail": {
   "activityId": 25466387179,

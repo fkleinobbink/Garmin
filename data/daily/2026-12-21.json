@@ -2,9 +2,9 @@
  "date": "2026-12-21",
  "summary": {
   "userProfileId": 132104720,
-  "totalKilocalories": 2577.0,
+  "totalKilocalories": 2866.0,
   "activeKilocalories": 581.0,
-  "bmrKilocalories": 1996.0,
+  "bmrKilocalories": 2285.0,
   "consumedKilocalories": null,
   "remainingKilocalories": null,
   "totalSteps": null,
@@ -17,13 +17,13 @@
   "dailyStepGoal": 7800,
   "wellnessStartTimeGmt": "2026-12-20T23:00:00.0",
   "wellnessStartTimeLocal": "2026-12-21T00:00:00.0",
-  "wellnessEndTimeGmt": "2026-12-21T19:58:00.0",
-  "wellnessEndTimeLocal": "2026-12-21T20:58:00.0",
-  "durationInMilliseconds": 75480000,
+  "wellnessEndTimeGmt": "2026-12-21T23:00:00.0",
+  "wellnessEndTimeLocal": "2026-12-22T00:00:00.0",
+  "durationInMilliseconds": 86400000,
   "wellnessDescription": null,
   "highlyActiveSeconds": 0,
   "activeSeconds": 0,
-  "sedentarySeconds": 75480,
+  "sedentarySeconds": 86400,
   "sleepingSeconds": 0,
   "includesWellnessData": true,
   "includesActivityData": true,
@@ -46,8 +46,8 @@
   "stressDuration": null,
   "restStressDuration": null,
   "activityStressDuration": null,
-  "uncategorizedStressDuration": 75480,
-  "totalStressDuration": 75480,
+  "uncategorizedStressDuration": 86400,
+  "totalStressDuration": 86400,
   "lowStressDuration": null,
   "mediumStressDuration": null,
   "highStressDuration": null,
@@ -80,8 +80,8 @@
   "latestSpo2ReadingTimeLocal": null,
   "averageMonitoringEnvironmentAltitude": 33.0,
   "bodyBatteryDynamicFeedbackEvent": {
-   "eventTimestampGmt": "2026-12-21T12:19:21",
-   "bodyBatteryLevel": "MODERATE",
+   "eventTimestampGmt": "2026-12-21T21:00:12",
+   "bodyBatteryLevel": "LOW",
    "feedbackShortType": "NO_DATA",
    "feedbackLongType": "NO_DATA"
   }
@@ -147,12 +147,12 @@
    "charged": null,
    "drained": null,
    "startTimestampGMT": "2026-12-20T23:00:00.0",
-   "endTimestampGMT": "2026-12-21T19:58:00.0",
+   "endTimestampGMT": "2026-12-21T23:00:00.0",
    "startTimestampLocal": "2026-12-21T00:00:00.0",
-   "endTimestampLocal": "2026-12-21T20:58:00.0",
+   "endTimestampLocal": "2026-12-22T00:00:00.0",
    "bodyBatteryDynamicFeedbackEvent": {
-    "eventTimestampGmt": "2026-12-21T12:19:21.0",
-    "bodyBatteryLevel": "MODERATE",
+    "eventTimestampGmt": "2026-12-21T21:00:12.0",
+    "bodyBatteryLevel": "LOW",
     "feedbackShortType": "NO_DATA",
     "feedbackLongType": "NO_DATA"
    }
@@ -229,11 +229,11 @@
    "qualifyingDive": false,
    "activityUUID": "77293d54-7bf3-4cde-8dd0-80ab485f15e6",
    "pr": false,
-   "decoDive": false,
-   "elevationCorrected": false,
-   "autoCalcCalories": true,
    "favorite": false,
+   "autoCalcCalories": true,
+   "elevationCorrected": false,
    "manualActivity": true,
+   "decoDive": false,
    "parent": false
   }
  ]

@@ -57,6 +57,8 @@
   "anaerobicTrainingEffectMessage": "NO_ANAEROBIC_BENEFIT_0",
   "splitSummaries": [],
   "isManualActivity": false,
+  "moderateIntensityMinutes": 2,
+  "vigorousIntensityMinutes": 58,
   "differenceBodyBattery": -14,
   "hrTimeInZone_1": 47.0,
   "hrTimeInZone_2": 414.998,
@@ -67,12 +69,12 @@
   "qualifyingDive": false,
   "activityUUID": "6422fa36-b7eb-446b-be14-4992eabfb26d",
   "pr": false,
-  "manualActivity": false,
-  "favorite": false,
-  "elevationCorrected": false,
-  "parent": false,
   "decoDive": false,
-  "autoCalcCalories": false
+  "elevationCorrected": false,
+  "autoCalcCalories": false,
+  "favorite": false,
+  "manualActivity": false,
+  "parent": false
  },
  "detail": {
   "activityId": 25482727577,
@@ -128,13 +130,13 @@
    "hasRunPowerWindData": null,
    "calendarEventInfo": null,
    "hasMultiDayActivities": false,
-   "personalRecord": false,
+   "runPowerWindDataEnabled": null,
    "trimmed": false,
    "autoCalcCalories": false,
    "favorite": false,
    "elevationCorrected": false,
    "manualActivity": false,
-   "runPowerWindDataEnabled": null,
+   "personalRecord": false,
    "gcj02": false
   },
   "summaryDTO": {
@@ -160,6 +162,8 @@
    "minActivityLapDuration": 3648.911,
    "directWorkoutFeel": 50,
    "directWorkoutRpe": 40,
+   "moderateIntensityMinutes": 2,
+   "vigorousIntensityMinutes": 58,
    "differenceBodyBattery": -14
   }
  }

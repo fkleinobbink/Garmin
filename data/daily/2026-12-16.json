@@ -285,13 +285,13 @@
    "endTimeGMT": "2026-12-16 20:39:29",
    "qualifyingDive": false,
    "activityUUID": "52dac106-3558-42b2-a84d-0dc5b20a51ef",
-   "autoCalcCalories": false,
-   "elevationCorrected": false,
+   "pr": false,
+   "manualActivity": false,
    "parent": false,
    "decoDive": false,
-   "favorite": false,
-   "pr": false,
-   "manualActivity": false
+   "elevationCorrected": false,
+   "autoCalcCalories": false,
+   "favorite": false
   }
  ]
 }

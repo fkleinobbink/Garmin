@@ -1,8 +1,8 @@
 {
- "synced_utc": "2026-12-23T21:55:16",
+ "synced_utc": "2026-12-24T12:22:44",
  "range": [
-  "2026-12-10",
-  "2026-12-23"
+  "2026-12-11",
+  "2026-12-24"
  ],
  "activities": [
   {
@@ -155,18 +155,6 @@
   }
  ],
  "hrv": {
-  "hrvSummaries": [
-   {
-    "calendarDate": "2026-12-10",
-    "weeklyAvg": null,
-    "lastNightAvg": 44,
-    "lastNight5MinHigh": 54,
-    "baseline": null,
-    "status": "NONE",
-    "feedbackPhrase": "ONBOARDING_1",
-    "createTimeStamp": "2026-12-10T03:04:47.382"
-   }
-  ],
-  "userProfilePk": 132104720
+  "no_data": "Garmin returned nothing for this request: nothing was recorded for that date yet, or your device doesn't measure it."
  }
 }

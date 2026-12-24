@@ -69,12 +69,12 @@
   "qualifyingDive": false,
   "activityUUID": "6422fa36-b7eb-446b-be14-4992eabfb26d",
   "pr": false,
-  "manualActivity": false,
-  "favorite": false,
-  "elevationCorrected": false,
-  "parent": false,
   "decoDive": false,
-  "autoCalcCalories": false
+  "manualActivity": false,
+  "parent": false,
+  "autoCalcCalories": false,
+  "elevationCorrected": false,
+  "favorite": false
  },
  "detail": {
   "activityId": 25482727577,
@@ -130,13 +130,13 @@
    "hasRunPowerWindData": null,
    "calendarEventInfo": null,
    "hasMultiDayActivities": false,
-   "runPowerWindDataEnabled": null,
+   "personalRecord": false,
    "trimmed": false,
    "autoCalcCalories": false,
    "favorite": false,
    "elevationCorrected": false,
    "manualActivity": false,
-   "personalRecord": false,
+   "runPowerWindDataEnabled": null,
    "gcj02": false
   },
   "summaryDTO": {

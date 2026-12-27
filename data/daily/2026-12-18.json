@@ -344,11 +344,11 @@
    "activityUUID": "3fd25002-f7ef-452f-aabe-4ac6c9f187b1",
    "pr": false,
    "decoDive": false,
-   "elevationCorrected": false,
-   "autoCalcCalories": false,
-   "favorite": false,
    "manualActivity": false,
-   "parent": false
+   "parent": false,
+   "autoCalcCalories": false,
+   "elevationCorrected": false,
+   "favorite": false
   }
  ]
 }

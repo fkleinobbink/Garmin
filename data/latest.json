@@ -1,8 +1,8 @@
 {
- "synced_utc": "2026-12-29T22:41:32",
+ "synced_utc": "2026-12-30T12:46:27",
  "range": [
-  "2026-12-16",
-  "2026-12-29"
+  "2026-12-17",
+  "2026-12-30"
  ],
  "activities": [
   {
@@ -127,25 +127,6 @@
    "calories": 1333.0,
    "aerobicTrainingEffect": 3.799999952316284,
    "anaerobicTrainingEffect": 0.8999999761581421,
-   "trainingEffectLabel": "AEROBIC_BASE",
-   "activityType": {
-    "typeId": 25,
-    "typeKey": "indoor_cycling",
-    "parentTypeId": 2
-   }
-  },
-  {
-   "activityId": 25418299663,
-   "activityName": "Indoorcycling",
-   "startTimeLocal": "2026-12-16 20:27:30",
-   "distance": 0.0,
-   "duration": 4319.26513671875,
-   "averageHR": 142.0,
-   "maxHR": 156.0,
-   "averageSpeed": 0.0,
-   "calories": 938.0,
-   "aerobicTrainingEffect": 3.200000047683716,
-   "anaerobicTrainingEffect": 0.20000000298023224,
    "trainingEffectLabel": "AEROBIC_BASE",
    "activityType": {
     "typeId": 25,

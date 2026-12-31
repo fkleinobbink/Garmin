@@ -1,0 +1,3 @@
+{
+ "error": "ToolError: POST https://personal.connectapi.garmin.com/personalapitoken-service/personal-api/personal-api-key/token returned HTTP 504: <!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"no-js ie8 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if gt IE 8]><!--> <html class=\"no-js\" lang=\"en-US\"> <!--<![endif]-->\n<head>\n\n<title>personal.connectapi.garmin.com | 504: Gateway ... (truncated). Garmin's servers had a problem; try again later."
+}

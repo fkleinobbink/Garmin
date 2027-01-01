@@ -275,11 +275,11 @@
    "activityUUID": "6422fa36-b7eb-446b-be14-4992eabfb26d",
    "pr": false,
    "favorite": false,
-   "decoDive": false,
-   "elevationCorrected": false,
    "autoCalcCalories": false,
-   "parent": false,
-   "manualActivity": false
+   "elevationCorrected": false,
+   "manualActivity": false,
+   "decoDive": false,
+   "parent": false
   }
  ]
 }

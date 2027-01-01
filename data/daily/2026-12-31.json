@@ -61,7 +61,7 @@
   "stressQualifier": "UNKNOWN",
   "measurableAwakeDuration": 0,
   "measurableAsleepDuration": 0,
-  "lastSyncTimestampGMT": "2026-12-30T23:59:13.691",
+  "lastSyncTimestampGMT": null,
   "minAvgHeartRate": null,
   "maxAvgHeartRate": null,
   "bodyBatteryChargedValue": null,
